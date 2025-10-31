@@ -1,0 +1,43 @@
+main {
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 850px;
+    margin: 0 auto;
+    
+}
+.card{
+    width: 250px;
+}
+
+.imagenes {
+    display: flex;
+    height: 40px;
+    width: 40px;
+    gap: 4px;
+}
+
+.btn {
+    background-color: black;
+    width: 290px;
+    height: 50px;
+    color: #ffff;
+}
+.carrito{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.carrito img{
+    width: 40px;
+}
+.banner{
+    text-align: center;
+    background-color: #521016;
+    color: #ffff;
+    flex: 1 1 100%;
+}
